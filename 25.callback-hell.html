@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Callback Hell (Nested)</title>
+</head>
+<body>
+  <script>
+    function getData(dataId, getNextData){
+      //2s
+      setTimeout(()=>{
+        console.log("Data =",dataId);
+        if(getNextData){
+          getNextData();
+        }
+      },2000);
+    }
+
+    // getData(134,getData(233));    wrong method because we cannot use parenthesis in callback.
+
+
+
+    // This is called Callback Hell.(Pyramid of Doom).
+    // This type of programming is difficult to understand and manage.
+
+    // To solve this problem we have a concept known as promises.
+
+    getData(1,()=>{
+      getData(2,()=>{
+        getData(3, ()=>{
+          getData(4, ()=>{
+            getData(5);
+          })
+        });
+      }); 
+    });
+  </script>
+</body>
+</html>

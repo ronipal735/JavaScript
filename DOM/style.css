@@ -1,0 +1,15 @@
+*{
+  margin: 10px;
+  padding: 0px;
+}
+.heading{
+  background-color: yellow;
+  color:darkgreen;
+}
+body{
+  background-color: aquamarine;
+}
+button{
+  color: aliceblue;
+  background-color: blue;
+}

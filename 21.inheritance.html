@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inheritance</title>
+</head>
+<body>
+  <script>
+   class routine{
+    sleeping(){
+      console.log("Sleep time.");
+    }
+    running(){
+      console.log("Running time.");
+    }
+    eat(){
+      console.log("Snacks time.");
+    }
+
+    // If there is same function is used then the first priorty is given to the CHILD CLASS.
+    work(){
+      console.log("Do nothing.");
+    }
+   }
+
+
+   // Here, no inheritance is appllied.
+   class doctor{
+    work (){
+      console.log("Take care of the patient.");
+    }
+   }
+
+
+   //Inheritance method is used here.
+   class engineer extends routine{
+    work(){
+      console.log("Build something.");
+    }
+   }
+
+   let roniObj = new engineer();
+  </script>
+</body>
+</html>

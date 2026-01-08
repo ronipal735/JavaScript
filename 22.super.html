@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>super Keyword</title> <!--It is used to call the constructor of its parents class to access the parents properties and methods.-->
+</head>
+<body>
+  <script>
+   class person{
+    constructor(name){
+      console.log("Enter parent constructor.");
+      this.species = "homo sapiens";
+      this.name = name;
+    }
+    eat(){
+      console.log("Snacks time.");
+    }
+   }
+
+
+   class engineer extends person{
+    constructor(branch){
+      console.log("Enter child constructor.");
+      super();          // it is used to invoke parent class constructor.
+      this.branch = branch;
+      console.log("Exit child constructor.");
+    }
+    work(){
+      console.log("Build something.");
+    }
+   }
+
+   class doctor extends person{
+    constructor(name){
+      super(name);                     // if we want to use this name constructor in parent constructor then we need to pass name method in super. 
+    }
+    work(){
+      super.eat();            // if we want to use parent class eat method then we use this method.
+      console.log("Take good care of the patient.")
+    }
+   }
+
+   let roniObj = new engineer("Computer Engineer");
+
+   let abcObj = new doctor("Akhil");
+
+  </script>
+</body>
+</html>

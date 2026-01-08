@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Functions</title>
+</head>
+
+<body>
+  <script>
+   
+   function generateRandomMove() {
+      let random= Math.random();
+      let randomMove = random * 3;
+      return randomMove;
+    }
+    console.log(generateRandomMove());
+    console.log(generateRandomMove());
+    console.log(generateRandomMove());
+    console.log(generateRandomMove());
+    console.log(generateRandomMove());
+    
+
+    
+    function determineDriveStatus(){
+      let age =50;
+      if(age>18){
+        return 'You can drive';
+      }
+      else{
+        return 'Use a Bicycle';
+      }
+    }
+    console.log(determineDriveStatus());
+    
+
+    
+    function sum(a,b){
+      let sum = a+b;
+      return sum;
+    }
+    let num = sum(5,9);
+    console.log(num);
+    
+
+    function sum(a,b){
+      let sum = a+b;
+      return sum;
+    }
+    console.log(sum(4,5));
+    console.log(sum(14,19));
+    console.log(sum(44,53));
+    console.log(sum(6,-4));
+    console.log(sum(9,5.4));
+
+    function toFarenheit(celciusValue){
+      return 9/5 *celciusValue +32;
+    }
+    console.log(toFarenheit(25));
+    console.log(toFarenheit(0));
+    console.log(toFarenheit(100));
+
+    function countVowels(str) {
+        let count = 0;
+        for (const char of str) {
+          if (char === 'a' || char === 'e' || char === 'i' || char === 'o' || char === 'u')
+          {
+            count++;
+          }
+        }
+        return count;
+      }
+  </script>
+</body>
+
+</html>

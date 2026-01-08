@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prototypes</title>        <!--It is a special property used for reference of an object.-->
+</head>
+<body>
+  <script>
+    const employee = {
+      calculateTax () {
+        console.log("Tax rate is 20%.");
+      },
+      calculateTax2 : function () {
+        console.log("Tax rate is 10%.");
+      }
+    }
+
+    const roni = {
+      salary: 59999,
+      calculateTax () {
+        console.log("Tax rate is 50%");                  //If any object and prototype have same method then object's method will be used.
+      }
+    }
+    const roni1 = {
+      salary: 69999,
+    }
+    const roni2 = {
+      salary: 52999,
+    }
+
+    roni.__proto__ = employee;
+    roni1.__proto__ = employee;
+    roni2.__proto__ = employee;
+
+  </script>
+</body>
+</html>

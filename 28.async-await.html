@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Async-Await</title>
+  <!-- Asyc function always return a promise. -->
+   <!-- Await pauses the execution of its surrounding async function until the promise is settled. -->
+    <!-- Await keyword can only be used in  an async function it can't be used normally in any other function.   -->
+</head>
+<body>
+  <script>
+    
+    // Doing with same example used in promise-chain.
+
+    function getData(dataId){
+      return new Promise((resolve, reject)=>{
+        setTimeout(()=>{
+          console.log("Data =",dataId);
+          resolve("success");
+        }, 4000);
+      });
+    }
+
+    // Async await
+
+    // async function getAllData(){
+    //   console.log("getting data1....");
+    //   await getData(1);
+    //   console.log("getting data2....");
+    //   await getData(2);
+    //   console.log("getting data3....");
+    //   await getData(3);
+    //   console.log("getting data4....");
+    //   await getData(4);
+    //   console.log("getting data5....");
+    //   await getData(5);
+    // }
+
+    // While using async, we need to once call the function in console for its execution.
+
+    // But using IIFE(Imediately invoked function expression) it is called immediately as soon as it is defined. Proper example is shown below-
+
+    (async function (){
+      console.log("getting data1....");
+      await getData(1);
+      console.log("getting data2....");
+      await getData(2);
+      console.log("getting data3....");
+      await getData(3);
+      console.log("getting data4....");
+      await getData(4);
+      console.log("getting data5....");
+      await getData(5);
+    })();
+
+    // The main disadvantage of using IIFE is that it is invoked only once.
+  </script>
+</body>
+</html>

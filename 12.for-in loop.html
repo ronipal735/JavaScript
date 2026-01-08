@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for-in Loop</title>
+</head>
+<body>
+  <script>                         //for-in is used for objects.
+  
+  let student={
+    name:"Roni",
+    age:22,
+    cgpa:7,
+    isPass:true,
+  };
+
+  for(let key in student){
+    console.log(`Key = ${key}  value = ${student[key]}`);              //string interpolation method   `string text ${expression} string text`
+  }
+
+  for(let key in student){
+    console.log("Key =",key,  "value =",student[key]);
+  }
+  </script>
+</body>
+</html>

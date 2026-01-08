@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON</title>
+</head>
+<body>
+  <script>
+    
+     let product ={
+      company:'Levis',
+      price: 1200,
+      rating:{
+        stars: 4,
+        noOfReviews:22,
+      }
+    };
+      console.log(typeof product);
+      console.log(product);
+      
+      let str=JSON.stringify(product);        //object to string
+      console.log(typeof str);
+      console.log(str);
+      
+      let newProduct= JSON.parse(str);      //string to object
+      console.log(typeof newProduct);
+      console.log(newProduct);
+
+      // localStorage.setItem('Name','Roni Pal');
+      // localStorage.setItem('Salary','10000');
+      // console.log(localStorage.getItem('Name'));
+
+      localStorage.setItem('Product',JSON.stringify(product));
+      
+      localStorage.removeItem('Salary');
+  </script>
+</body>
+</html>
